@@ -1,0 +1,2082 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    overflow-x: hidden;
+    overflow-y: hidden;
+    height: 100vh;
+    position: fixed;
+    width: 100%;
+    touch-action: pan-x;
+    background-color: #1a1a1a;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    background-color: #1a1a1a;
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+
+/* Swipe Container */
+.swipe-container {
+    display: flex;
+    width: 200%;
+    height: 100vh;
+    transition: transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    will-change: transform;
+    touch-action: pan-x;
+    -webkit-overflow-scrolling: touch;
+    user-select: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+}
+
+.swipe-container.swiped {
+    transform: translateX(-50%);
+}
+
+/* View Container */
+.view {
+    width: 50%;
+    height: 100vh;
+    flex-shrink: 0;
+    position: relative;
+    overflow: hidden;
+    touch-action: pan-x;
+    -webkit-overflow-scrolling: touch;
+}
+
+/* ========== WHATSAPP VIEW ========== */
+
+/* Main Content WhatsApp */
+.main-content-whatsapp {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #1a1a1a;
+}
+
+.view-whatsapp {
+    background-color: #1a1a1a;
+}
+
+.view-whatsapp .background-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    overflow: hidden;
+    background-color: #1a1a1a;
+}
+
+.view-whatsapp .background-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    transform: scale(1.1);
+    min-width: 110%;
+    min-height: 110%;
+}
+
+/* QR Code Container WhatsApp */
+.qr-container-whatsapp {
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.qr-border-whatsapp {
+    position: relative;
+    padding: 28px;
+    background: #E0612D;
+    border-radius: 35px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+.qr-border-whatsapp .qr-code {
+    display: block;
+    width: 280px;
+    height: 280px;
+    background-color: #fff;
+    border-radius: 12px;
+    position: relative;
+    z-index: 2;
+    object-fit: contain;
+}
+
+/* Logo Container WhatsApp */
+.logo-container-whatsapp {
+    position: absolute;
+    top: 65%;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.joy-agency-logo {
+    max-width: 350px;
+    width: auto;
+    height: auto;
+    display: block;
+}
+
+
+/* ========== NESCAFÉ VIEW ========== */
+
+/* Header Nescafé */
+.header-nescafe {
+    background-color: #3d2817;
+    width: 100%;
+    padding: 15px 20px;
+    position: relative;
+    z-index: 100;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.header-container-nescafe {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.nescafe-logo {
+    height: 50px;
+    width: auto;
+    display: block;
+    object-fit: contain;
+}
+
+.navigation-nescafe {
+    display: flex;
+    gap: 30px;
+    flex: 1;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.nav-link-nescafe {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 16px;
+    transition: opacity 0.3s ease;
+    padding: 5px 0;
+}
+
+.nav-link-nescafe:hover {
+    opacity: 0.7;
+}
+
+.header-icons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-shrink: 0;
+}
+
+.menu-icon-button,
+.search-icon-button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 5px;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: opacity 0.3s ease;
+}
+
+.menu-icon-button:hover,
+.search-icon-button:hover {
+    opacity: 0.7;
+}
+
+.menu-icon-svg,
+.search-icon-svg {
+    color: #ffffff;
+}
+
+/* Main Content Nescafé */
+.main-content-nescafe {
+    position: relative;
+    width: 100%;
+    height: calc(100vh - 80px);
+    overflow: hidden;
+    display: flex;
+}
+
+.nescafe-section {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.nescafe-section-left {
+    background-color: #ffffff;
+}
+
+.nescafe-section-right {
+    background-color: #000000;
+}
+
+.view-nescafe {
+    background-color: #000000;
+}
+
+.main-content-nescafe {
+    background-color: #000000;
+}
+
+.nescafe-machine {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+    transform: scale(2.2);
+}
+
+.nescafe-machine-left {
+    padding: 0;
+    max-width: 100%;
+    max-height: 100%;
+    width: 100%;
+    height: 100%;
+}
+
+.nescafe-machine-right {
+    padding: 0;
+    max-width: 100%;
+    max-height: 100%;
+    width: 100%;
+    height: 100%;
+}
+
+/* QR Code Container Nescafé */
+.qr-container-nescafe {
+    position: absolute;
+    top: 5%;
+    right: 5%;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.qr-border-nescafe {
+    position: relative;
+    padding: 15px;
+    background: #ffffff;
+    border: 3px solid #3d2817;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.qr-border-nescafe .qr-code-nescafe {
+    display: block;
+    width: 200px;
+    height: 200px;
+    background-color: #fff;
+    border-radius: 8px;
+    position: relative;
+    z-index: 2;
+    object-fit: contain;
+}
+
+/* ========== LEGO VIEW ========== */
+
+/* Header LEGO */
+.header-lego {
+    background-color: #FFD700;
+    width: 100%;
+    padding: 15px 20px;
+    position: relative;
+    z-index: 100;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.header-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* LEGO Logo */
+.lego-logo {
+    width: 80px;
+    height: 80px;
+    display: block;
+    object-fit: contain;
+}
+
+/* Navigation */
+.navigation {
+    display: flex;
+    gap: 30px;
+    flex: 1;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.nav-link {
+    color: #000;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: opacity 0.3s ease;
+    padding: 5px 0;
+}
+
+.nav-link:hover {
+    opacity: 0.7;
+}
+
+/* Search Bar */
+.search-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+    min-width: 200px;
+}
+
+.search-icon {
+    position: absolute;
+    left: 12px;
+    color: #666;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.search-input {
+    width: 100%;
+    padding: 10px 15px 10px 40px;
+    border: 1px solid #ddd;
+    border-radius: 25px;
+    background-color: #fff;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.search-input:focus {
+    border-color: #E60012;
+    box-shadow: 0 0 0 3px rgba(230, 0, 18, 0.1);
+}
+
+.search-input::placeholder {
+    color: #999;
+}
+
+/* Main Content */
+.main-content {
+    position: relative;
+    width: 100%;
+    height: calc(100vh - 110px);
+    overflow: hidden;
+}
+
+/* Remove any borders or lines from Starbucks, Nike and Samsung views */
+.view-starbucks .main-content,
+.view-nike .main-content,
+.view-samsung .main-content {
+    border: none !important;
+    border-bottom: none !important;
+    box-shadow: none !important;
+}
+
+.view-starbucks,
+.view-nike,
+.view-samsung {
+    border: none !important;
+    border-bottom: none !important;
+}
+
+.view-starbucks *,
+.view-samsung * {
+    border-bottom: none !important;
+}
+
+.view-starbucks header::after,
+.view-starbucks header::before,
+.view-samsung header::after,
+.view-samsung header::before {
+    display: none !important;
+    content: none !important;
+}
+
+/* Background Container */
+.background-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.background-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.view-nike .background-image {
+    object-position: center center;
+}
+
+/* QR Code Container LEGO */
+.qr-container-lego {
+    position: absolute;
+    top: 50%;
+    right: 10%;
+    transform: translateY(-50%);
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.qr-border-lego {
+    position: relative;
+    padding: 16px;
+    background: #FFD700;
+    border: 2px solid #000;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.qr-border-lego::before {
+    content: '';
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    right: 2px;
+    bottom: 2px;
+    border: 14px solid #E60012;
+    border-radius: 10px;
+    pointer-events: none;
+}
+
+.qr-border-lego::after {
+    content: '';
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    right: 16px;
+    bottom: 16px;
+    border: 5px solid #FFD700;
+    border-radius: 5px;
+    pointer-events: none;
+}
+
+.qr-code {
+    display: block;
+    width: 200px;
+    height: 200px;
+    background-color: #fff;
+    border-radius: 3px;
+    position: relative;
+    z-index: 2;
+}
+
+/* ========== STARBUCKS VIEW ========== */
+
+/* Header Starbucks */
+.header-starbucks {
+    background-color: #ffffff;
+    width: 100%;
+    padding: 15px 20px;
+    position: relative;
+    z-index: 100;
+    border: none;
+    border-bottom: none;
+    box-shadow: none;
+}
+
+.header-starbucks .header-container {
+    border: none;
+    border-bottom: none;
+}
+
+.starbucks-logo {
+    width: 60px;
+    height: 60px;
+    display: block;
+    object-fit: contain;
+}
+
+.header-starbucks .nav-link {
+    color: #000;
+}
+
+.store-locator {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+}
+
+.pin-icon {
+    color: #000;
+    flex-shrink: 0;
+}
+
+/* QR Code Container Starbucks */
+.qr-container-starbucks {
+    position: absolute;
+    top: 50%;
+    left: 10%;
+    transform: translateY(-50%);
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.qr-border-starbucks {
+    position: relative;
+    padding: 20px;
+    background: #ffffff;
+    border: 10px solid #00704A;
+    border-radius: 20px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.qr-border-starbucks .qr-code {
+    display: block;
+    width: 200px;
+    height: 200px;
+    background-color: #fff;
+    border-radius: 10px;
+    position: relative;
+    z-index: 2;
+}
+
+/* ========== FALABELLA VIEW ========== */
+
+/* Header Falabella */
+.header-falabella {
+    background-color: #ffffff;
+    width: 100%;
+    padding: 15px 20px 0;
+    position: relative;
+    z-index: 100;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.logo-menu-container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex: 1;
+}
+
+.menu-toggle {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 5px;
+    color: #00A335;
+}
+
+.menu-icon {
+    color: #00A335;
+}
+
+.menu-text {
+    font-weight: 600;
+    font-size: 16px;
+    color: #00A335;
+    text-transform: uppercase;
+}
+
+.falabella-logo {
+    height: 40px;
+    width: auto;
+    display: block;
+    object-fit: contain;
+}
+
+.header-falabella .header-container {
+    border-bottom: 2px solid #00A335;
+    padding-bottom: 15px;
+}
+
+.header-falabella .search-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+    min-width: 200px;
+}
+
+.header-falabella .search-icon {
+    position: absolute;
+    left: 12px;
+    color: #666;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.header-falabella .search-input {
+    width: 100%;
+    padding: 10px 15px 10px 40px;
+    border: 1px solid #ddd;
+    border-radius: 25px;
+    background-color: #fff;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.header-falabella .search-input:focus {
+    border-color: #00A335;
+    box-shadow: 0 0 0 3px rgba(0, 163, 53, 0.1);
+}
+
+.header-falabella .search-input::placeholder {
+    color: #999;
+}
+
+/* Secondary Navigation Falabella */
+.secondary-nav {
+    display: flex;
+    gap: 25px;
+    padding: 12px 20px;
+    background-color: #ffffff;
+    border-bottom: 2px solid #00A335;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+}
+
+.secondary-nav-link {
+    color: #333;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 14px;
+    transition: color 0.3s ease;
+    white-space: nowrap;
+}
+
+.secondary-nav-link:hover {
+    color: #00A335;
+}
+
+/* QR Code Container Falabella */
+.qr-container-falabella {
+    position: absolute;
+    bottom: 20%;
+    left: 5%;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.qr-border-falabella {
+    position: relative;
+    padding: 16px;
+    background: #BFFF00;
+    border: 3px solid #BFFF00;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.qr-border-falabella .qr-code {
+    display: block;
+    width: 200px;
+    height: 200px;
+    background-color: #fff;
+    border-radius: 8px;
+    position: relative;
+    z-index: 2;
+}
+
+/* ========== NIKE VIEW ========== */
+
+/* Header Nike */
+.header-nike {
+    background-color: #ffffff;
+    width: 100%;
+    padding: 15px 20px 0;
+    position: relative;
+    z-index: 100;
+}
+
+.nike-logo {
+    height: 70px;
+    width: auto;
+    display: block;
+    object-fit: contain;
+}
+
+.header-nike .nav-link-nike {
+    color: #000;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 14px;
+    padding: 10px 0;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.header-nike .nav-link-nike:hover {
+    color: #666;
+}
+
+.header-nike .nav-link-nike.active {
+    color: #000;
+    font-weight: 600;
+}
+
+.header-nike .header-container {
+    padding-bottom: 10px;
+}
+
+/* Active Indicator for Nike */
+.nav-indicator {
+    display: none;
+}
+
+.header-nike .search-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+    min-width: 200px;
+}
+
+.header-nike .search-icon {
+    position: absolute;
+    left: 12px;
+    color: #666;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.header-nike .search-input {
+    width: 100%;
+    padding: 10px 15px 10px 40px;
+    border: 1px solid #ddd;
+    border-radius: 25px;
+    background-color: #f5f5f5;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+}
+
+.header-nike .search-input:focus {
+    border-color: #000;
+    box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.1);
+    background-color: #fff;
+}
+
+.header-nike .search-input::placeholder {
+    color: #999;
+}
+
+/* QR Code Container Nike */
+.qr-container-nike {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.qr-border-nike {
+    position: relative;
+    padding: 12px;
+    background: #ffffff;
+    border: 2px solid #333;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.qr-border-nike .qr-code {
+    display: block;
+    width: 200px;
+    height: 200px;
+    background-color: #fff;
+    border-radius: 4px;
+    position: relative;
+    z-index: 2;
+}
+
+/* ========== SAMSUNG VIEW ========== */
+
+/* Header Samsung */
+.header-samsung {
+    background-color: #ffffff;
+    width: 100%;
+    padding: 15px 20px;
+    position: relative;
+    z-index: 100;
+    border: none;
+    border-bottom: none;
+    box-shadow: none;
+}
+
+.header-samsung .header-container {
+    border: none;
+    border-bottom: none;
+}
+
+.samsung-logo {
+    height: 30px;
+    width: auto;
+    display: block;
+    object-fit: contain;
+}
+
+.header-samsung .nav-link-samsung {
+    color: #000;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.header-samsung .nav-link-samsung:hover {
+    color: #1428A0;
+}
+
+.header-samsung .search-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+    min-width: 200px;
+}
+
+.header-samsung .search-icon {
+    position: absolute;
+    left: 12px;
+    color: #666;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.header-samsung .search-input {
+    width: 100%;
+    padding: 10px 15px 10px 40px;
+    border: 1px solid #ddd;
+    border-radius: 25px;
+    background-color: #f5f5f5;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+}
+
+.header-samsung .search-input:focus {
+    border-color: #1428A0;
+    box-shadow: 0 0 0 3px rgba(20, 40, 160, 0.1);
+    background-color: #fff;
+}
+
+.header-samsung .search-input::placeholder {
+    color: #999;
+}
+
+/* QR Code Container Samsung */
+.qr-container-samsung {
+    position: absolute;
+    top: 50%;
+    left: 5%;
+    transform: translateY(-50%);
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.qr-border-samsung {
+    position: relative;
+    padding: 12px;
+    background: #ffffff;
+    border: 2px solid #000;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.qr-border-samsung .qr-code {
+    display: block;
+    width: 200px;
+    height: 200px;
+    background-color: #fff;
+    border-radius: 4px;
+    position: relative;
+    z-index: 2;
+}
+
+/* Swipe Indicators */
+.swipe-indicators {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 10px;
+    z-index: 1000;
+}
+
+.indicator {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.5);
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.indicator.active {
+    background-color: #fff;
+    transform: scale(1.2);
+}
+
+/* Responsive Design */
+
+/* Tablets (768px - 1024px) */
+@media (min-width: 768px) and (max-width: 1024px) {
+    .header-nescafe {
+        padding: 18px 30px;
+    }
+
+    .header-container-nescafe {
+        gap: 25px;
+        flex-wrap: nowrap;
+    }
+
+    .nescafe-logo {
+        height: 55px;
+        flex-shrink: 0;
+    }
+
+    .navigation-nescafe {
+        gap: 30px;
+        flex: 1;
+        justify-content: center;
+        flex-wrap: nowrap;
+    }
+
+    .nav-link-nescafe {
+        font-size: 16px;
+        white-space: nowrap;
+    }
+
+    .header-icons {
+        gap: 20px;
+        flex-shrink: 0;
+    }
+
+    .menu-icon-svg,
+    .search-icon-svg {
+        width: 22px;
+        height: 22px;
+    }
+
+    .main-content-nescafe {
+        height: calc(100vh - 85px);
+    }
+
+    .nescafe-section {
+        height: 100%;
+    }
+
+    .nescafe-machine {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        padding: 0;
+        transform: scale(1.6);
+    }
+
+    .nescafe-machine-left {
+        padding: 0;
+        width: 100%;
+        height: 100%;
+    }
+
+    .nescafe-machine-right {
+        padding: 0;
+        width: 100%;
+        height: 100%;
+    }
+
+    .qr-container-nescafe {
+        top: 8%;
+        right: 6%;
+    }
+
+    .qr-border-nescafe {
+        padding: 15px;
+        border-width: 3px;
+    }
+
+    .qr-border-nescafe .qr-code-nescafe {
+        width: 200px;
+        height: 200px;
+    }
+
+    .qr-container-whatsapp {
+        top: 38%;
+    }
+
+    .qr-border-whatsapp {
+        padding: 20px;
+    }
+
+    .qr-border-whatsapp .qr-code {
+        width: 240px;
+        height: 240px;
+    }
+
+    .logo-container-whatsapp {
+        top: 63%;
+    }
+
+    .joy-agency-logo {
+        max-width: 300px;
+    }
+
+    .header-lego, .header-starbucks, .header-falabella, .header-nike, .header-samsung {
+        padding: 16px 24px;
+    }
+
+    .header-container {
+        max-width: 100%;
+        padding: 0;
+        gap: 20px;
+        flex-wrap: nowrap;
+    }
+
+    .lego-logo {
+        width: 75px;
+        height: 75px;
+        flex-shrink: 0;
+    }
+
+    .starbucks-logo {
+        width: 58px;
+        height: 58px;
+        flex-shrink: 0;
+    }
+
+    .falabella-logo {
+        height: 38px;
+    }
+
+    .nike-logo {
+        height: 65px;
+    }
+
+    .samsung-logo {
+        height: 28px;
+    }
+
+    .navigation {
+        gap: 28px;
+        flex: 1;
+        justify-content: center;
+        flex-wrap: nowrap;
+    }
+
+    .nav-link {
+        font-size: 15px;
+        letter-spacing: 0.8px;
+        white-space: nowrap;
+    }
+
+    .search-container {
+        min-width: 200px;
+        max-width: 250px;
+        flex-shrink: 0;
+    }
+
+    .search-input {
+        padding: 10px 15px 10px 40px;
+        font-size: 14px;
+    }
+
+    .main-content {
+        height: calc(100vh - 107px);
+    }
+
+    .qr-container-lego {
+        right: 8%;
+    }
+
+    .qr-container-starbucks {
+        left: 8%;
+    }
+
+    .qr-container-falabella {
+        left: 6%;
+        bottom: 22%;
+    }
+
+    .qr-container-nike {
+        left: 50%;
+        top: 50%;
+    }
+
+    .qr-container-samsung {
+        left: 6%;
+    }
+
+    .qr-code {
+        width: 200px;
+        height: 200px;
+    }
+
+    .qr-border-lego {
+        padding: 15px;
+    }
+
+    .qr-border-lego::before {
+        border-width: 13px;
+    }
+
+    .qr-border-lego::after {
+        border-width: 4px;
+        top: 15px;
+        left: 15px;
+        right: 15px;
+        bottom: 15px;
+    }
+
+    .qr-border-starbucks {
+        padding: 18px;
+        border-width: 9px;
+    }
+
+    .swipe-indicators {
+        bottom: 25px;
+    }
+
+    .indicator {
+        width: 14px;
+        height: 14px;
+    }
+}
+
+/* Tablets Portrait */
+@media (min-width: 768px) and (max-width: 1024px) and (orientation: portrait) {
+    .header-nescafe {
+        padding: 16px 25px;
+    }
+
+    .nescafe-logo {
+        height: 50px;
+    }
+
+    .navigation-nescafe {
+        gap: 28px;
+    }
+
+    .nav-link-nescafe {
+        font-size: 15px;
+    }
+
+    .main-content-nescafe {
+        height: calc(100vh - 82px);
+    }
+
+    .nescafe-section {
+        height: 100%;
+    }
+
+    .nescafe-machine {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        padding: 0;
+        transform: scale(1.5);
+    }
+
+    .nescafe-machine-left {
+        padding: 0;
+        width: 100%;
+        height: 100%;
+    }
+
+    .nescafe-machine-right {
+        padding: 0;
+        width: 100%;
+        height: 100%;
+    }
+
+    .qr-container-nescafe {
+        top: 8%;
+        right: 5%;
+    }
+
+    .qr-border-nescafe {
+        padding: 15px;
+    }
+
+    .qr-border-nescafe .qr-code-nescafe {
+        width: 180px;
+        height: 180px;
+    }
+
+    .qr-container-whatsapp {
+        top: 37%;
+    }
+
+    .qr-border-whatsapp .qr-code {
+        width: 220px;
+        height: 220px;
+    }
+
+    .logo-container-whatsapp {
+        top: 62%;
+    }
+
+    .joy-agency-logo {
+        max-width: 280px;
+    }
+
+    .header-lego, .header-starbucks, .header-falabella, .header-nike, .header-samsung {
+        padding: 15px 20px;
+    }
+
+    .header-container {
+        gap: 18px;
+    }
+
+    .lego-logo {
+        width: 72px;
+        height: 72px;
+    }
+
+    .starbucks-logo {
+        width: 56px;
+        height: 56px;
+    }
+
+    .navigation {
+        gap: 24px;
+    }
+
+    .nav-link {
+        font-size: 14px;
+    }
+
+    .search-container {
+        min-width: 190px;
+    }
+
+    .main-content {
+        height: calc(100vh - 102px);
+    }
+
+    .qr-container-lego {
+        right: 6%;
+    }
+
+    .qr-container-starbucks {
+        left: 6%;
+    }
+
+    .qr-code {
+        width: 190px;
+        height: 190px;
+    }
+
+    .qr-border-lego {
+        padding: 14px;
+    }
+
+    .qr-border-lego::before {
+        border-width: 12px;
+    }
+
+    .qr-border-starbucks {
+        padding: 17px;
+        border-width: 8px;
+    }
+}
+
+/* Tablets Landscape */
+@media (min-width: 768px) and (max-width: 1024px) and (orientation: landscape) {
+    .header-nescafe {
+        padding: 14px 28px;
+    }
+
+    .nescafe-logo {
+        height: 48px;
+    }
+
+    .navigation-nescafe {
+        gap: 32px;
+    }
+
+    .nav-link-nescafe {
+        font-size: 15px;
+    }
+
+    .main-content-nescafe {
+        height: calc(100vh - 78px);
+    }
+
+    .nescafe-section {
+        height: 100%;
+    }
+
+    .nescafe-machine {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        padding: 0;
+        transform: scale(1.7);
+    }
+
+    .nescafe-machine-left {
+        padding: 0;
+        width: 100%;
+        height: 100%;
+    }
+
+    .nescafe-machine-right {
+        padding: 0;
+        width: 100%;
+        height: 100%;
+    }
+
+    .qr-container-nescafe {
+        top: 8%;
+        right: 8%;
+    }
+
+    .qr-border-nescafe {
+        padding: 15px;
+    }
+
+    .qr-border-nescafe .qr-code-nescafe {
+        width: 190px;
+        height: 190px;
+    }
+
+    .qr-container-whatsapp {
+        top: 39%;
+    }
+
+    .qr-border-whatsapp .qr-code {
+        width: 230px;
+        height: 230px;
+    }
+
+    .logo-container-whatsapp {
+        top: 64%;
+    }
+
+    .joy-agency-logo {
+        max-width: 310px;
+    }
+
+    .header-lego, .header-starbucks, .header-falabella, .header-nike, .header-samsung {
+        padding: 14px 22px;
+    }
+
+    .header-container {
+        gap: 22px;
+    }
+
+    .lego-logo {
+        width: 70px;
+        height: 70px;
+    }
+
+    .starbucks-logo {
+        width: 54px;
+        height: 54px;
+    }
+
+    .navigation {
+        gap: 30px;
+    }
+
+    .nav-link {
+        font-size: 15px;
+    }
+
+    .search-container {
+        min-width: 210px;
+    }
+
+    .main-content {
+        height: calc(100vh - 98px);
+    }
+
+    .qr-container-lego {
+        right: 9%;
+    }
+
+    .qr-container-starbucks {
+        left: 9%;
+    }
+
+    .qr-code {
+        width: 210px;
+        height: 210px;
+    }
+
+    .qr-border-lego {
+        padding: 16px;
+    }
+
+    .qr-border-lego::before {
+        border-width: 14px;
+    }
+
+    .qr-border-starbucks {
+        padding: 19px;
+        border-width: 9px;
+    }
+}
+
+/* Small Tablets and Large Phones (481px - 767px) */
+@media (min-width: 481px) and (max-width: 767px) {
+    .header-lego, .header-starbucks {
+        padding: 13px 16px;
+    }
+
+    .header-container {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .lego-logo {
+        width: 65px;
+        height: 65px;
+    }
+
+    .starbucks-logo {
+        width: 50px;
+        height: 50px;
+    }
+
+    .navigation {
+        gap: 18px;
+        order: 2;
+        width: auto;
+        flex: 0 1 auto;
+    }
+
+    .nav-link {
+        font-size: 13px;
+    }
+
+    .search-container {
+        order: 3;
+        width: 100%;
+        min-width: unset;
+    }
+
+    .qr-container-lego {
+        right: 4%;
+    }
+
+    .qr-container-starbucks {
+        left: 4%;
+    }
+
+    .qr-code {
+        width: 160px;
+        height: 160px;
+    }
+}
+
+/* Mobile Devices (up to 767px) */
+@media (max-width: 767px) {
+    .header-nescafe {
+        padding: 12px 15px;
+    }
+
+    .header-container-nescafe {
+        flex-direction: row;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .nescafe-logo {
+        height: 35px;
+    }
+
+    .navigation-nescafe {
+        gap: 15px;
+        order: 3;
+        width: 100%;
+        justify-content: flex-start;
+    }
+
+    .nav-link-nescafe {
+        font-size: 14px;
+    }
+
+    .header-icons {
+        order: 2;
+        gap: 12px;
+    }
+
+    .main-content-nescafe {
+        height: calc(100vh - 70px);
+    }
+
+    .nescafe-section {
+        width: 100%;
+        height: 100%;
+    }
+
+    .nescafe-machine {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        padding: 0;
+        transform: scale(2.4);
+    }
+
+    .nescafe-machine-left {
+        padding: 0;
+        width: 100%;
+        height: 100%;
+    }
+
+    .nescafe-machine-right {
+        padding: 0;
+        width: 100%;
+        height: 100%;
+    }
+
+    .qr-container-nescafe {
+        top: 5%;
+        right: 5%;
+    }
+
+    .qr-border-nescafe {
+        padding: 12px;
+    }
+
+    .qr-border-nescafe .qr-code-nescafe {
+        width: 150px;
+        height: 150px;
+    }
+
+    .header-lego, .header-starbucks {
+        padding: 12px 15px;
+    }
+
+    .header-container {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 15px;
+    }
+
+    .logo {
+        align-self: flex-start;
+    }
+
+    .lego-logo {
+        width: 60px;
+        height: 60px;
+        object-fit: contain;
+    }
+
+    .starbucks-logo {
+        width: 50px;
+        height: 50px;
+        object-fit: contain;
+    }
+
+    .navigation {
+        justify-content: flex-start;
+        gap: 15px;
+        order: 3;
+        width: 100%;
+    }
+
+    .nav-link {
+        font-size: 13px;
+    }
+
+    .search-container {
+        order: 2;
+        width: 100%;
+        min-width: unset;
+    }
+
+    .store-locator {
+        order: 4;
+        width: 100%;
+        justify-content: flex-start;
+    }
+
+    .qr-container-lego {
+        right: 5%;
+    }
+
+    .qr-container-starbucks {
+        left: 5%;
+    }
+
+    .qr-code {
+        width: 150px;
+        height: 150px;
+    }
+
+    .qr-container-whatsapp {
+        top: 38%;
+    }
+
+    .qr-border-whatsapp {
+        padding: 16px;
+    }
+
+    .qr-border-whatsapp .qr-code {
+        width: 180px;
+        height: 180px;
+    }
+
+    .logo-container-whatsapp {
+        top: 62%;
+    }
+
+    .joy-agency-logo {
+        max-width: 250px;
+    }
+
+    .qr-border-lego {
+        padding: 10px;
+    }
+
+    .qr-border-lego::before {
+        border-width: 10px;
+    }
+
+    .qr-border-lego::after {
+        border-width: 4px;
+        top: 12px;
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+    }
+
+    .qr-border-starbucks {
+        padding: 15px;
+        border-width: 8px;
+    }
+}
+
+/* Small Mobile Devices */
+@media (max-width: 480px) {
+    .header-nescafe {
+        padding: 10px 12px;
+    }
+
+    .nescafe-logo {
+        height: 30px;
+    }
+
+    .navigation-nescafe {
+        gap: 12px;
+    }
+
+    .nav-link-nescafe {
+        font-size: 13px;
+    }
+
+    .main-content-nescafe {
+        height: calc(100vh - 65px);
+    }
+
+    .nescafe-section {
+        height: 100%;
+    }
+
+    .nescafe-machine {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        padding: 0;
+        transform: scale(2.4);
+    }
+
+    .nescafe-machine-left {
+        padding: 0;
+        width: 100%;
+        height: 100%;
+    }
+
+    .nescafe-machine-right {
+        padding: 0;
+        width: 100%;
+        height: 100%;
+    }
+
+    .qr-container-nescafe {
+        top: 5%;
+        right: 3%;
+    }
+
+    .qr-border-nescafe {
+        padding: 10px;
+    }
+
+    .qr-border-nescafe .qr-code-nescafe {
+        width: 120px;
+        height: 120px;
+    }
+
+    .header-lego, .header-starbucks {
+        padding: 10px 12px;
+    }
+
+    .lego-logo {
+        width: 50px;
+        height: 50px;
+        object-fit: contain;
+    }
+
+    .starbucks-logo {
+        width: 45px;
+        height: 45px;
+        object-fit: contain;
+    }
+
+    .navigation {
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    .nav-link {
+        font-size: 12px;
+    }
+
+    .search-input {
+        padding: 8px 12px 8px 35px;
+        font-size: 13px;
+    }
+
+    .search-icon {
+        width: 18px;
+        height: 18px;
+        left: 10px;
+    }
+
+    .qr-container-lego {
+        right: 3%;
+    }
+
+    .qr-container-starbucks {
+        left: 3%;
+    }
+
+    .qr-code {
+        width: 120px;
+        height: 120px;
+    }
+
+    .qr-container-whatsapp {
+        top: 35%;
+    }
+
+    .qr-border-whatsapp {
+        padding: 12px;
+        border-radius: 25px;
+    }
+
+    .qr-border-whatsapp .qr-code {
+        width: 140px;
+        height: 140px;
+    }
+
+    .logo-container-whatsapp {
+        top: 60%;
+    }
+
+    .joy-agency-logo {
+        max-width: 200px;
+    }
+
+    .qr-border-lego {
+        padding: 8px;
+        border-width: 1.5px;
+    }
+
+    .qr-border-lego::before {
+        border-width: 8px;
+        top: 1.5px;
+        left: 1.5px;
+        right: 1.5px;
+        bottom: 1.5px;
+    }
+
+    .qr-border-lego::after {
+        border-width: 3px;
+        top: 9.5px;
+        left: 9.5px;
+        right: 9.5px;
+        bottom: 9.5px;
+    }
+
+    .qr-border-starbucks {
+        padding: 12px;
+        border-width: 6px;
+    }
+}
+
+/* Landscape Orientation for Mobile */
+@media (max-width: 767px) and (orientation: landscape) {
+    .main-content {
+        height: calc(100vh - 90px);
+    }
+
+    .qr-container-lego {
+        right: 3%;
+    }
+
+    .qr-container-starbucks {
+        left: 3%;
+    }
+
+    .qr-code {
+        width: 140px;
+        height: 140px;
+    }
+
+    .qr-container-whatsapp {
+        top: 38%;
+    }
+
+    .qr-border-whatsapp .qr-code {
+        width: 160px;
+        height: 160px;
+    }
+
+    .logo-container-whatsapp {
+        top: 63%;
+    }
+
+    .joy-agency-logo {
+        max-width: 220px;
+    }
+}
+
+/* Large Tablets and Small Desktops (1025px - 1399px) */
+@media (min-width: 1025px) and (max-width: 1399px) {
+    .header-nescafe {
+        padding: 18px 35px;
+    }
+
+    .nescafe-logo {
+        height: 60px;
+    }
+
+    .navigation-nescafe {
+        gap: 35px;
+    }
+
+    .nav-link-nescafe {
+        font-size: 17px;
+    }
+
+    .main-content-nescafe {
+        height: calc(100vh - 88px);
+    }
+
+    .nescafe-section {
+        height: 100%;
+    }
+
+    .nescafe-machine {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        padding: 0;
+        transform: scale(2.4);
+    }
+
+    .nescafe-machine-left {
+        padding: 0;
+        width: 100%;
+        height: 100%;
+    }
+
+    .nescafe-machine-right {
+        padding: 0;
+        width: 100%;
+        height: 100%;
+    }
+
+    .qr-container-nescafe {
+        top: 5%;
+        right: 10%;
+    }
+
+    .qr-border-nescafe .qr-code-nescafe {
+        width: 240px;
+        height: 240px;
+    }
+
+    .header-lego, .header-starbucks {
+        padding: 16px 28px;
+    }
+
+    .header-container {
+        gap: 25px;
+    }
+
+    .lego-logo {
+        width: 78px;
+        height: 78px;
+    }
+
+    .starbucks-logo {
+        width: 60px;
+        height: 60px;
+    }
+
+    .navigation {
+        gap: 32px;
+    }
+
+    .nav-link {
+        font-size: 16px;
+    }
+
+    .search-container {
+        min-width: 220px;
+    }
+
+    .qr-container-lego {
+        right: 10%;
+    }
+
+    .qr-container-starbucks {
+        left: 10%;
+    }
+
+    .qr-code {
+        width: 210px;
+        height: 210px;
+    }
+}
+
+/* Large Screens */
+@media (min-width: 1400px) {
+    .header-nescafe {
+        padding: 20px 40px;
+    }
+
+    .nescafe-logo {
+        height: 65px;
+    }
+
+    .navigation-nescafe {
+        gap: 40px;
+    }
+
+    .nav-link-nescafe {
+        font-size: 18px;
+    }
+
+    .main-content-nescafe {
+        height: calc(100vh - 95px);
+    }
+
+    .nescafe-section {
+        height: 50%;
+    }
+
+    .nescafe-machine {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        padding: 0;
+        transform: scale(2.4);
+    }
+
+    .nescafe-machine-left {
+        padding: 0;
+        width: 100%;
+        height: 100%;
+    }
+
+    .nescafe-machine-right {
+        padding: 0;
+        width: 100%;
+        height: 100%;
+    }
+
+    .qr-container-nescafe {
+        top: 5%;
+        right: 12%;
+    }
+
+    .qr-border-nescafe .qr-code-nescafe {
+        width: 260px;
+        height: 260px;
+    }
+
+    .qr-code {
+        width: 220px;
+        height: 220px;
+    }
+
+    .qr-container-lego {
+        right: 12%;
+    }
+
+    .qr-container-starbucks {
+        left: 12%;
+    }
+}

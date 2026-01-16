@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <title>Landing Pages</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Swipe Container -->
+    <div class="swipe-container" id="swipeContainer">
+        <!-- Vista 0: WhatsApp -->
+        <div class="view view-whatsapp active" id="viewWhatsapp">
+            <!-- Main Content WhatsApp -->
+            <main class="main-content main-content-whatsapp">
+                <!-- Background Image Container -->
+                <div class="background-container">
+                    <img src="images/Landing-07.jpg" alt="Landing Background" class="background-image">
+                </div>
+
+                <!-- QR Code Container WhatsApp -->
+                <div class="qr-container qr-container-whatsapp">
+                    <div class="qr-border qr-border-whatsapp">
+                        <img src="images/qrLinea6.jpeg" alt="WhatsApp QR Code" class="qr-code">
+                    </div>
+                </div>
+
+                <!-- Logo Container -->
+                <div class="logo-container-whatsapp">
+                    <img src="images/JoyAgency_Logo_Alternativas-04.png" alt="Joy Agency Logo" class="joy-agency-logo">
+                </div>
+            </main>
+        </div>
+
+        <!-- Vista 1: Nescafé -->
+        <div class="view view-nescafe" id="viewNescafe">
+            <!-- Header Nescafé -->
+            <header class="header header-nescafe">
+                <div class="header-container header-container-nescafe">
+                    <!-- Logo Nescafé -->
+                    <div class="logo logo-nescafe">
+                        <img src="images/latest_logo_white.png" alt="Nescafé" class="nescafe-logo">
+                    </div>
+
+                    <!-- Navigation -->
+                    <nav class="navigation navigation-nescafe">
+                        <a href="#" class="nav-link nav-link-nescafe">Nuestros cafés</a>
+                        <a href="#" class="nav-link nav-link-nescafe">Recetas</a>
+                        <a href="#" class="nav-link nav-link-nescafe">Sustentabilidad</a>
+                    </nav>
+
+                    <!-- Menu and Search Icons -->
+                    <div class="header-icons">
+                        <button class="menu-icon-button" aria-label="Menú">
+                            <svg class="menu-icon-svg" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M3 12h18M3 6h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </button>
+                        <button class="search-icon-button" aria-label="Buscar">
+                            <svg class="search-icon-svg" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="11" cy="11" r="8" stroke="currentColor" stroke-width="2"/>
+                                <path d="m21 21-4.35-4.35" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Main Content Nescafé -->
+            <main class="main-content main-content-nescafe">
+                <!-- Full Screen Section - Dark Background with Right Machine -->
+                <div class="nescafe-section nescafe-section-right">
+                    <img src="images/maquinaDerecha.jpg" alt="Nescafé Machine Right" class="nescafe-machine nescafe-machine-right">
+                    
+                    <!-- QR Code Container Nescafé -->
+                    <div class="qr-container qr-container-nescafe">
+                        <div class="qr-border qr-border-nescafe">
+                            <img src="images/qrNescafe.jpeg" alt="Nescafé QR Code" class="qr-code qr-code-nescafe">
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <!-- Swipe Indicators -->
+    <div class="swipe-indicators">
+        <span class="indicator active" data-view="0"></span>
+        <span class="indicator" data-view="1"></span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
